@@ -1,4 +1,5 @@
 Overview
+
 This project demonstrates the design and implementation of a relational database for an E-commerce platform.
 It stores information about customers, products, orders, and payments, and provides insights into sales and customer behavior using SQL queries.
 The project highlights skills in:
@@ -7,6 +8,7 @@ Data management (DML)
 Writing analytical SQL queries
 Generating business insights
 🗂️ Database Schema
+
 The database consists of four main tables:
 1. Customers – stores customer details (ID, Name, Email, City).
 2. Products – stores product catalog (ID, Name, Category, Price).
@@ -21,7 +23,9 @@ Top 5 customers by spending
 Most popular products
 Orders within a specific date range
 Payment status tracking
+
 🧑‍💻 Example Queries
+
 1️⃣ Total Revenue
 SELECT SUM(amount) AS Total_Revenue
 FROM Payments
@@ -42,9 +46,10 @@ JOIN Orders o ON p.product_id = o.product_id
 GROUP BY p.product_name
 ORDER BY Total_Sold DESC
 LIMIT 1;
+
 🚀 How to Run
 1. Clone this repository:
-git clone https://github.com/your-username/ecommerce-sql-project.git
+git clone https://github.com/ankita-14-art/ecommerce-sql-project.git
 2. Open MySQL Workbench (or any SQL client).
 3. Copy-paste the SQL script to create tables and insert data.
 4. Run the queries to analyze results.
@@ -56,6 +61,7 @@ How many orders are pending or completed?
 ✨ Tech Stack
 Database: MySQL
 Language: SQL
+
 📌 Author
 👩‍💻 Ankita Dash
 📧 [Email](ankita.rmdash@gmail.com)
